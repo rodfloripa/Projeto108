@@ -1,4 +1,4 @@
-# Experimento A/B com Redes Sociais, Cluster Randomization e CUPED
+# Cuped Explicado: Experimento A/B com Redes Sociais, Cluster Randomization e CUPED
 
 ## 1. Objetivo
 
